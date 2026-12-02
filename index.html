@@ -1,0 +1,1421 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>amazon日本中文_日亚中文购物攻略_亚马逊日本站中文使用指南</title>
+<meta name="description" content="amazon日本中文购物攻略，涵盖日亚中文界面设置、直邮运费与关税、热门品类榜单、转运与代购比较、账号注册与支付方式，适合首次在亚马逊日本站下单的中文用户参考。">
+<meta name="keywords" content="日亚中文界面设置,亚马逊日本站直邮,日亚转运代购对比,日本亚马逊支付方式,日亚关税计算">
+<style>
+:root{
+  --ink:#1b2430;
+  --ink-soft:#4a5568;
+  --ink-mute:#7b8794;
+  --line:#e3e8ef;
+  --line-soft:#eef2f7;
+  --bg:#f4f6fa;
+  --panel:#ffffff;
+  --brand:#ff7a18;
+  --brand-deep:#d95f00;
+  --brand-soft:#fff2e6;
+  --navy:#173a63;
+  --navy-soft:#e8effa;
+  --teal:#0f7a72;
+  --teal-soft:#e5f4f2;
+  --radius:12px;
+  --radius-sm:8px;
+  --shadow:0 1px 2px rgba(23,58,99,.06),0 6px 20px rgba(23,58,99,.07);
+  --shadow-lg:0 10px 34px rgba(23,58,99,.13);
+  --header-h:60px;
+  --notice-h:38px;
+  --stick:calc(var(--header-h) + var(--notice-h));
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+[id]{scroll-margin-top:calc(var(--stick) + 14px)}
+
+/* ---------- 吸顶公告条 ---------- */
+.notice-bar{
+  position:sticky;top:0;z-index:60;
+  height:var(--notice-h);
+  background:linear-gradient(90deg,#173a63,#22548c 60%,#2a6aa8);
+  color:#eaf1fb;
+  display:flex;align-items:center;
+  font-size:13px;
+  overflow:hidden;
+}
+.notice-inner{
+  width:100%;max-width:1400px;margin:0 auto;padding:0 20px;
+  display:flex;align-items:center;gap:12px;
+  white-space:nowrap;overflow:hidden;
+}
+.notice-tag{
+  flex:none;background:var(--brand);color:#fff;font-weight:700;
+  font-size:11px;letter-spacing:.06em;padding:2px 8px;border-radius:20px;
+}
+.notice-track{overflow:hidden;flex:1;min-width:0}
+.notice-track span{
+  display:inline-block;padding-right:60px;
+  animation:marquee 34s linear infinite;
+}
+.notice-bar:hover .notice-track span{animation-play-state:paused}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.notice-track span{animation:none}}
+
+/* ---------- 页头 ---------- */
+.site-header{
+  position:sticky;top:var(--notice-h);z-index:55;
+  height:var(--header-h);
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1400px;margin:0 auto;height:100%;padding:0 20px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(140deg,#ff9a44,#e05c00);
+  display:grid;place-items:center;
+  box-shadow:0 3px 10px rgba(224,92,0,.32);
+}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-size:16px;font-weight:800;letter-spacing:.01em;color:var(--navy)}
+.brand-sub{font-size:10.5px;color:var(--ink-mute);letter-spacing:.14em}
+.main-nav{display:flex;align-items:center;gap:4px;flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.main-nav::-webkit-scrollbar{display:none}
+.main-nav a{
+  flex:none;font-size:14px;color:var(--ink-soft);padding:7px 11px;border-radius:7px;
+  transition:background .18s,color .18s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.header-actions{display:flex;align-items:center;gap:10px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:190px;height:34px;border:1px solid var(--line);border-radius:20px;
+  padding:0 34px 0 14px;font-size:13px;background:var(--bg);color:var(--ink);
+  transition:border-color .18s,background .18s,width .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);background:#fff;width:220px}
+.search-box button{
+  position:absolute;right:3px;width:28px;height:28px;border:0;border-radius:50%;
+  background:var(--brand);color:#fff;cursor:pointer;display:grid;place-items:center;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.btn-nav{
+  height:34px;padding:0 15px;border-radius:18px;border:1px solid var(--navy);
+  background:var(--navy);color:#fff;font-size:13px;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:6px;transition:background .18s;
+}
+.btn-nav:hover{background:#0f2a49}
+.menu-toggle{display:none}
+.search-feedback{
+  display:none;font-size:12.5px;color:var(--brand-deep);
+  background:var(--brand-soft);border:1px solid #ffd9b8;
+  padding:6px 12px;border-radius:8px;margin-top:10px;
+}
+.search-feedback.show{display:block}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 88% -12%,rgba(255,122,24,.16),transparent 62%),
+    radial-gradient(760px 360px at 4% 110%,rgba(23,58,99,.11),transparent 66%),
+    linear-gradient(170deg,#ffffff 0%,#f7f9fd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1400px;margin:0 auto;padding:44px 20px 40px;
+  display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  gap:40px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;font-weight:600;color:var(--brand-deep);
+  background:var(--brand-soft);border:1px solid #ffdcbd;
+  padding:5px 12px;border-radius:20px;margin-bottom:16px;
+}
+.hero-eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--brand);display:block}
+.hero h1{
+  font-size:clamp(30px,4.2vw,46px);
+  line-height:1.18;letter-spacing:-.01em;
+  color:var(--navy);font-weight:800;margin-bottom:16px;
+}
+.hero h1 em{font-style:normal;color:var(--brand-deep);position:relative;white-space:nowrap}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;
+  background:rgba(255,122,24,.22);border-radius:4px;z-index:-1;
+}
+.hero-lead{font-size:15.5px;color:var(--ink-soft);max-width:52ch;margin-bottom:22px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.btn-primary,.btn-ghost{
+  display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 20px;
+  border-radius:22px;font-size:14px;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .16s,box-shadow .16s,background .16s;
+}
+.btn-primary{background:linear-gradient(135deg,#ff8a2b,#e05c00);color:#fff;box-shadow:0 6px 18px rgba(224,92,0,.3)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 9px 24px rgba(224,92,0,.36)}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--navy);background:var(--navy-soft)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;padding-top:20px;border-top:1px dashed var(--line)}
+.hero-stat b{display:block;font-size:22px;color:var(--navy);font-weight:800;line-height:1.2}
+.hero-stat span{font-size:12.5px;color:var(--ink-mute)}
+
+/* 首屏视觉构图 */
+.hero-visual{position:relative;min-height:340px}
+.hv-card{
+  position:absolute;background:#fff;border:1px solid var(--line);border-radius:14px;
+  box-shadow:var(--shadow-lg);padding:14px;
+}
+.hv-main{
+  inset:14px 26px auto auto;width:min(100%,300px);
+  top:22px;right:0;left:auto;
+  transform:rotate(-1.6deg);
+}
+.hv-main-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.hv-main-head span{font-size:12px;font-weight:700;color:var(--navy)}
+.hv-main-head b{font-size:11px;color:var(--teal);background:var(--teal-soft);padding:2px 8px;border-radius:20px}
+.hv-row{display:flex;gap:9px;align-items:center;padding:7px 0;border-top:1px solid var(--line-soft)}
+.hv-row:first-of-type{border-top:0}
+.hv-thumb{
+  width:38px;height:38px;border-radius:8px;flex:none;
+  background:linear-gradient(135deg,#ffe0c4,#ffbe86);
+  display:grid;place-items:center;font-size:11px;font-weight:800;color:#a34800;
+}
+.hv-thumb.b{background:linear-gradient(135deg,#d9e7fb,#a9c8ee);color:#1c4f8a}
+.hv-thumb.c{background:linear-gradient(135deg,#d6f0e9,#a3ddcd);color:#0b6157}
+.hv-row-txt{min-width:0;flex:1}
+.hv-row-txt b{display:block;font-size:12.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-row-txt i{font-style:normal;font-size:11px;color:var(--ink-mute)}
+.hv-side{
+  left:0;bottom:26px;width:196px;transform:rotate(2.2deg);
+  background:linear-gradient(160deg,#173a63,#24578f);border:0;color:#dbe8f7;
+}
+.hv-side h4{font-size:12px;letter-spacing:.08em;color:#9fc0e6;margin-bottom:8px;font-weight:600}
+.hv-side li{font-size:12.5px;padding:4px 0;display:flex;justify-content:space-between;gap:8px}
+.hv-side li b{color:#fff;font-weight:700}
+.hv-pill{
+  position:absolute;top:0;left:34px;
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:6px 13px;font-size:12px;font-weight:700;color:var(--teal);
+  box-shadow:var(--shadow);transform:rotate(-2.4deg);
+}
+.hv-flag{
+  position:absolute;right:6px;bottom:0;
+  background:var(--brand);color:#fff;border-radius:10px;padding:9px 14px;
+  font-size:12px;font-weight:700;box-shadow:0 8px 20px rgba(224,92,0,.3);
+  transform:rotate(-1.2deg);
+}
+.hv-flag b{display:block;font-size:17px;line-height:1.25}
+
+/* ---------- 主布局：三栏门户 ---------- */
+.layout{
+  max-width:1400px;margin:0 auto;padding:30px 20px 56px;
+  display:grid;grid-template-columns:176px minmax(0,1fr) 244px;
+  gap:26px;align-items:start;
+}
+.col-left,.col-right{position:sticky;top:calc(var(--stick) + 16px)}
+.panel{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.side-block{padding:16px 14px}
+.side-block + .side-block{border-top:1px solid var(--line-soft)}
+.side-title{
+  font-size:12px;font-weight:800;color:var(--ink-mute);letter-spacing:.1em;
+  margin-bottom:11px;display:flex;align-items:center;gap:7px;
+}
+.side-title::before{content:"";width:3px;height:12px;border-radius:2px;background:var(--brand)}
+.chan-list li + li{margin-top:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:7px 9px;border-radius:7px;font-size:13.5px;color:var(--ink-soft);
+  transition:background .16s,color .16s;
+}
+.chan-list a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.chan-list a span{font-size:11px;color:var(--ink-mute);font-variant-numeric:tabular-nums}
+.chan-list a:hover span{color:var(--brand-deep)}
+
+/* 右栏 */
+.rank-list{counter-reset:rk}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:9px;padding:8px 0;
+  border-bottom:1px dashed var(--line-soft);font-size:13px;
+}
+.rank-list li:last-child{border-bottom:0}
+.rank-list li::before{
+  content:counter(rk);flex:none;width:18px;height:18px;border-radius:5px;
+  background:var(--line-soft);color:var(--ink-mute);font-size:11px;font-weight:800;
+  display:grid;place-items:center;margin-top:2px;
+}
+.rank-list li:nth-child(-n+3)::before{background:var(--brand);color:#fff}
+.rank-list b{display:block;font-weight:600;color:var(--ink);line-height:1.45}
+.rank-list i{font-style:normal;font-size:11.5px;color:var(--ink-mute)}
+.update-feed li{padding:8px 0;border-bottom:1px dashed var(--line-soft);font-size:12.5px}
+.update-feed li:last-child{border-bottom:0}
+.update-feed b{display:block;color:var(--navy);font-weight:600;font-size:12.8px;margin-bottom:2px}
+.update-feed span{color:var(--ink-mute)}
+.side-cta{
+  background:linear-gradient(155deg,#173a63,#2a6aa8);border:0;color:#dce9f8;
+  padding:16px;border-radius:var(--radius);
+}
+.side-cta h4{font-size:13.5px;color:#fff;margin-bottom:6px}
+.side-cta p{font-size:12.3px;line-height:1.65;margin-bottom:12px;color:#bed4ec}
+.side-cta .btn-primary{height:34px;font-size:12.5px;padding:0 14px;width:100%;justify-content:center}
+
+/* 主栏 */
+.main-col{display:flex;flex-direction:column;gap:26px;min-width:0}
+.sec{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+.sec-head{
+  display:flex;align-items:flex-end;justify-content:space-between;gap:16px;
+  flex-wrap:wrap;margin-bottom:18px;padding-bottom:12px;border-bottom:1px solid var(--line-soft);
+}
+.sec-head h2{
+  font-size:19px;color:var(--navy);font-weight:800;letter-spacing:-.01em;
+  display:flex;align-items:center;gap:9px;
+}
+.sec-head h2::before{content:"";width:4px;height:19px;border-radius:2px;background:linear-gradient(180deg,#ff8a2b,#e05c00)}
+.sec-head p{font-size:12.8px;color:var(--ink-mute)}
+.sec-more{font-size:12.8px;color:var(--brand-deep);font-weight:600;white-space:nowrap}
+.sec-more:hover{text-decoration:underline}
+
+/* 概览 */
+.overview p{font-size:14.5px;color:var(--ink-soft);line-height:1.85;margin-bottom:13px}
+.overview p strong{color:var(--navy);font-weight:700}
+.overview-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{
+  font-size:12.5px;padding:5px 12px;border-radius:20px;
+  background:var(--navy-soft);color:#1f4d80;border:1px solid #d3e2f5;font-weight:500;
+}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;
+  background:#fff;display:flex;flex-direction:column;
+  transition:transform .18s,box-shadow .18s,border-color .18s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color:#ffd0a8}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--line-soft)}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-badge{
+  position:absolute;top:9px;left:9px;font-size:11px;font-weight:700;
+  background:rgba(23,58,99,.9);color:#fff;padding:2px 9px;border-radius:20px;
+  backdrop-filter:blur(4px);
+}
+.card-badge.hot{background:rgba(224,92,0,.94)}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1;gap:8px}
+.card-body h3{font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.45}
+.card-desc{font-size:12.8px;color:var(--ink-soft);line-height:1.68;flex:1}
+.tag-row{display:flex;flex-wrap:wrap;gap:5px}
+.tag{
+  font-size:11px;padding:2px 8px;border-radius:5px;
+  background:var(--bg);color:var(--ink-mute);border:1px solid var(--line);
+}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding-top:9px;border-top:1px dashed var(--line-soft);font-size:11.8px;color:var(--ink-mute);
+}
+.card-meta b{color:var(--brand-deep);font-weight:700;font-variant-numeric:tabular-nums}
+.card-meta .rate{color:var(--teal);font-weight:700}
+
+/* 最新更新 紧凑列表 */
+.feed-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:2px 22px}
+.feed-item{
+  display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line-soft);
+  align-items:flex-start;
+}
+.feed-item:hover .feed-name{color:var(--brand-deep)}
+.feed-time{
+  flex:none;font-size:11.5px;font-weight:700;color:var(--teal);background:var(--teal-soft);
+  padding:2px 8px;border-radius:5px;margin-top:2px;font-variant-numeric:tabular-nums;
+}
+.feed-txt{min-width:0}
+.feed-name{font-size:13.6px;font-weight:600;color:var(--navy);line-height:1.5;transition:color .16s}
+.feed-sum{font-size:12.5px;color:var(--ink-mute);line-height:1.6}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cat-item{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 14px;
+  background:linear-gradient(160deg,#fff,#fafcfe);
+  transition:border-color .16s,box-shadow .16s,transform .16s;display:block;
+}
+.cat-item:hover{border-color:var(--brand);box-shadow:0 4px 14px rgba(224,92,0,.12);transform:translateY(-2px)}
+.cat-item b{display:block;font-size:14px;color:var(--navy);margin-bottom:3px;font-weight:700}
+.cat-item span{font-size:12px;color:var(--ink-mute);line-height:1.55}
+.cat-count{display:inline-block;margin-top:7px;font-size:11px;color:var(--brand-deep);background:var(--brand-soft);padding:1px 8px;border-radius:20px;font-weight:600}
+
+/* 深度解析 */
+.deep p{font-size:14.3px;color:var(--ink-soft);line-height:1.88;margin-bottom:12px}
+.deep h3{
+  font-size:15.5px;color:var(--navy);font-weight:800;margin:22px 0 10px;
+  padding-left:11px;border-left:3px solid var(--brand);line-height:1.4;
+}
+.deep h3:first-of-type{margin-top:4px}
+.deep ul{margin:8px 0 14px}
+.deep ul li{
+  font-size:13.8px;color:var(--ink-soft);line-height:1.8;padding-left:18px;position:relative;margin-bottom:5px;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:3px;top:11px;width:5px;height:5px;
+  border-radius:50%;background:var(--brand);
+}
+.deep ul li b{color:var(--navy)}
+.callout{
+  background:var(--teal-soft);border:1px solid #c7e7e2;border-left:3px solid var(--teal);
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0;padding:12px 15px;margin:14px 0;
+  font-size:13.4px;color:#0c5c55;line-height:1.75;
+}
+.callout b{color:#08453f}
+
+/* 体验指南：编号步骤 */
+.steps{display:flex;flex-direction:column;gap:0;counter-reset:st}
+.step{
+  display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;
+  padding:14px 0;border-bottom:1px dashed var(--line-soft);counter-increment:st;
+}
+.step:last-child{border-bottom:0}
+.step::before{
+  content:counter(st);width:32px;height:32px;border-radius:9px;
+  background:var(--navy-soft);color:var(--navy);font-weight:800;font-size:14px;
+  display:grid;place-items:center;border:1px solid #d5e3f6;
+}
+.step h4{font-size:14px;color:var(--navy);font-weight:700;margin-bottom:4px}
+.step p{font-size:13.4px;color:var(--ink-soft);line-height:1.75}
+.step p b{color:var(--brand-deep)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:9px}
+.faq-item{border:1px solid var(--line);border-radius:var(--radius-sm);background:#fff;overflow:hidden}
+.faq-item[open]{border-color:#ffd0a8;box-shadow:0 4px 16px rgba(224,92,0,.08)}
+.faq-item summary{
+  cursor:pointer;padding:13px 40px 13px 15px;font-size:14px;font-weight:600;
+  color:var(--navy);position:relative;list-style:none;line-height:1.6;
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{
+  content:"+";position:absolute;right:15px;top:50%;transform:translateY(-50%);
+  font-size:19px;color:var(--brand);font-weight:400;line-height:1;transition:transform .2s;
+}
+.faq-item[open] summary::after{content:"−";transform:translateY(-50%) rotate(180deg)}
+.faq-item summary:hover{background:var(--brand-soft)}
+.faq-body{padding:0 15px 15px;font-size:13.5px;color:var(--ink-soft);line-height:1.82;border-top:1px solid var(--line-soft);padding-top:12px}
+.faq-body b{color:var(--navy)}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:12px}
+.comment{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 14px;
+  background:#fcfdff;display:flex;flex-direction:column;gap:8px;
+}
+.cm-head{display:flex;align-items:center;gap:9px}
+.cm-avatar{
+  width:30px;height:30px;border-radius:50%;flex:none;
+  display:grid;place-items:center;font-size:12.5px;font-weight:800;color:#fff;
+}
+.cm-name{font-size:13px;font-weight:700;color:var(--navy)}
+.cm-meta{font-size:11px;color:var(--ink-mute)}
+.cm-text{font-size:13px;color:var(--ink-soft);line-height:1.72}
+.cm-text em{font-style:normal;color:var(--brand-deep);font-weight:600}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column}
+.news-item{
+  display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;
+  padding:13px 0;border-bottom:1px dashed var(--line-soft);align-items:start;
+}
+.news-item:last-child{border-bottom:0}
+.news-item img{width:96px;height:66px;object-fit:cover;border-radius:7px;border:1px solid var(--line)}
+.news-item h4{font-size:14px;font-weight:700;color:var(--navy);margin-bottom:4px;line-height:1.5}
+.news-item h4:hover{color:var(--brand-deep)}
+.news-date{font-size:11.5px;color:var(--ink-mute);font-variant-numeric:tabular-nums;margin-bottom:3px;display:block}
+.news-sum{font-size:12.8px;color:var(--ink-soft);line-height:1.65}
+
+/* 相关推荐 标签索引 */
+.rec-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rec-tag{
+  display:inline-flex;align-items:center;gap:7px;
+  border:1px solid var(--line);background:#fff;border-radius:22px;
+  padding:7px 15px;font-size:13px;color:var(--ink-soft);font-weight:500;
+  transition:all .16s;
+}
+.rec-tag:hover{border-color:var(--brand);background:var(--brand-soft);color:var(--brand-deep);transform:translateY(-1px)}
+.rec-tag i{font-style:normal;font-size:11px;color:var(--ink-mute)}
+.rec-tag:hover i{color:var(--brand-deep)}
+
+/* 榜单 + 时间线补充 */
+.supp-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.bill-list{counter-reset:bl}
+.bill-list li{
+  counter-increment:bl;display:flex;gap:11px;padding:10px 0;border-bottom:1px dashed var(--line-soft);
+}
+.bill-list li:last-child{border-bottom:0}
+.bill-list li::before{
+  content:counter(bl);flex:none;width:22px;height:22px;border-radius:6px;
+  background:var(--line-soft);color:var(--ink-mute);font-size:12px;font-weight:800;
+  display:grid;place-items:center;margin-top:1px;
+}
+.bill-list li:nth-child(1)::before{background:#e05c00;color:#fff}
+.bill-list li:nth-child(2)::before{background:#ff8a2b;color:#fff}
+.bill-list li:nth-child(3)::before{background:#ffb066;color:#fff}
+.bill-txt b{display:block;font-size:13.4px;color:var(--ink);font-weight:600;line-height:1.5}
+.bill-txt span{font-size:12px;color:var(--ink-mute)}
+.bill-txt em{font-style:normal;color:var(--brand-deep);font-weight:700;font-variant-numeric:tabular-nums}
+
+.timeline{position:relative;padding-left:20px}
+.timeline::before{
+  content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,#ffc999,#e3e8ef);
+}
+.tl-item{position:relative;padding:0 0 16px 4px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-19px;top:7px;width:9px;height:9px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.tl-date{font-size:11.5px;font-weight:700;color:var(--brand-deep);font-variant-numeric:tabular-nums}
+.tl-txt{font-size:13px;color:var(--ink-soft);line-height:1.65}
+.tl-txt b{color:var(--navy)}
+
+/* 页尾 */
+.site-footer{
+  background:linear-gradient(172deg,#122c4c,#0d2138);
+  color:#a9c0d9;padding:44px 0 0;margin-top:10px;
+}
+.footer-inner{max-width:1400px;margin:0 auto;padding:0 20px}
+.footer-top{
+  display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));
+  gap:34px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.1);
+}
+.footer-brand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.footer-brand .brand-name{color:#fff;font-size:16px}
+.footer-desc{font-size:13px;line-height:1.8;color:#8ea9c6;max-width:36ch}
+.footer-col h4{font-size:13px;color:#fff;font-weight:700;margin-bottom:12px;letter-spacing:.04em}
+.footer-col li{margin-bottom:8px}
+.footer-col a{font-size:13px;color:#9db6d1;transition:color .16s}
+.footer-col a:hover{color:#ffab61}
+.footer-bottom{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
+  padding:18px 0 24px;font-size:12px;color:#6f8bab;line-height:1.75;
+}
+.footer-bottom span{max-width:70ch}
+.footer-note{font-size:11.8px;color:#5f7c9c;padding-bottom:20px;line-height:1.7}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1180px){
+  .layout{grid-template-columns:minmax(0,1fr) 250px}
+  .col-left{display:none}
+  .main-nav{display:none}
+  .menu-toggle{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:34px;height:34px;border-radius:8px;border:1px solid var(--line);
+    background:#fff;cursor:pointer;color:var(--navy);flex:none;
+  }
+  .mobile-nav{
+    display:none;position:fixed;left:0;right:0;top:var(--stick);z-index:54;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);
+    padding:12px 16px 16px;
+  }
+  .mobile-nav.open{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:6px}
+  .mobile-nav a{padding:9px 11px;border-radius:8px;font-size:13.5px;color:var(--ink-soft);background:var(--bg)}
+  .mobile-nav a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:30px}
+  .hero-visual{min-height:300px;max-width:460px}
+  .supp-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .col-right{position:static;order:2}
+  .main-col{order:1}
+  .col-right .panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .col-right .side-block + .side-block{border-top:0;border-left:1px solid var(--line-soft)}
+  .col-right .side-cta{grid-column:1/-1;margin:0}
+}
+@media (max-width:740px){
+  body{font-size:14.5px}
+  :root{--header-h:56px;--notice-h:34px}
+  .header-inner{padding:0 14px;gap:12px}
+  .brand-sub{display:none}
+  .search-box input{width:120px}
+  .search-box input:focus{width:140px}
+  .btn-nav{display:none}
+  .hero-inner{padding:28px 14px 30px}
+  .hero h1{font-size:27px}
+  .hero-lead{font-size:14.5px}
+  .hero-stats{gap:18px}
+  .hero-stat b{font-size:19px}
+  .hero-visual{min-height:280px}
+  .hv-main{position:relative;inset:auto;width:100%;transform:none;margin-bottom:12px}
+  .hv-side{position:relative;left:auto;bottom:auto;width:100%;transform:none;margin-bottom:12px}
+  .hv-pill,.hv-flag{position:static;display:inline-block;transform:none;margin-bottom:10px}
+  .hero-visual{display:flex;flex-direction:column}
+  .layout{padding:20px 14px 40px;gap:18px}
+  .sec{padding:17px 15px}
+  .sec-head h2{font-size:17px}
+  .feed-list{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:76px minmax(0,1fr);gap:11px}
+  .news-item img{width:76px;height:56px}
+  .comment-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr;gap:24px}
+  .col-right .panel{grid-template-columns:1fr}
+  .col-right .side-block + .side-block{border-left:0;border-top:1px solid var(--line-soft)}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps .step{grid-template-columns:32px minmax(0,1fr);gap:11px}
+  .step::before{width:28px;height:28px;font-size:13px}
+}
+@media (max-width:420px){
+  .cat-grid{grid-template-columns:1fr}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .btn-primary,.btn-ghost{justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice-bar" role="region" aria-label="站内更新公告">
+  <div class="notice-inner">
+    <span class="notice-tag">更新</span>
+    <div class="notice-track">
+      <span>本周新增 9 条日亚中文购物条目：日本站中文界面设置流程已更新 · 2026 冬季家电与母婴直邮运费对照上线 · 新增「关税与消费税」测算示例 4 组 · 关西转运仓时效数据刷新</span>
+    </div>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="brand" aria-label="amazon日本中文 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+          <path d="M3 7.5h6.2l1.7 3.4 1.8-3.4H19" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M3 12.5h4.4l2.4 4.6h3.6l2.2-4.6H21" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity=".72"/>
+          <circle cx="19.5" cy="5.5" r="1.6" fill="#fff" opacity=".9"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">amazon日本中文</span>
+        <span class="brand-sub">日亚中文购物参考站</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#picks">精选条目</a>
+      <a href="#latest">最新更新</a>
+      <a href="#cats">分类入口</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">体验指南</a>
+      <a href="#faq">常见问答</a>
+      <a href="#news">相关资讯</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-box">
+        <input id="siteSearch" type="search" placeholder="搜索条目 / 分类" aria-label="搜索本站内容">
+        <button id="searchBtn" type="button" aria-label="执行搜索">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.4" stroke="#fff" stroke-width="2.2"/>
+            <path d="M15.8 15.8 21 21" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <a class="btn-nav" href="#guide">新手上路</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="展开导航菜单">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+    <a href="#overview">领域概览</a>
+    <a href="#picks">精选条目</a>
+    <a href="#latest">最新更新</a>
+    <a href="#cats">分类入口</a>
+    <a href="#deep">深度解析</a>
+    <a href="#guide">体验指南</a>
+    <a href="#faq">常见问答</a>
+    <a href="#comments">用户评论</a>
+    <a href="#news">相关资讯</a>
+    <a href="#recs">相关推荐</a>
+  </nav>
+</header>
+
+<div id="top"></div>
+
+<!-- 首屏 -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <span class="hero-eyebrow"><i></i>日亚中文购物 · 2026 冬季版</span>
+      <h1>amazon日本中文</h1>
+      <p class="hero-lead">从中文界面设置、直邮与转运选择，到关税测算、支付方式与热门品类清单，把在亚马逊日本站下单前后会遇到的判断点逐条拆开讲清楚。</p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#picks">查看精选条目
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h13M12.5 6l6 6-6 6" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn-ghost" href="#guide">先看体验指南</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><b>42</b><span>条中文购物条目</span></div>
+        <div class="hero-stat"><b>11</b><span>个垂直分类</span></div>
+        <div class="hero-stat"><b>2026.11</b><span>运费数据更新</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <span class="hv-pill">中文界面已就绪</span>
+      <div class="hv-card hv-main">
+        <div class="hv-main-head"><span>购物车 · 直邮中国</span><b>可配送</b></div>
+        <div class="hv-row">
+          <span class="hv-thumb">相机</span>
+          <span class="hv-row-txt"><b>富士 instax mini 12</b><i>含税 ¥8,980 · 直邮</i></span>
+        </div>
+        <div class="hv-row">
+          <span class="hv-thumb b">护肤</span>
+          <span class="hv-row-txt"><b>资生堂 红腰子 100ml</b><i>含税 ¥13,200 · 需转运</i></span>
+        </div>
+        <div class="hv-row">
+          <span class="hv-thumb c">母婴</span>
+          <span class="hv-row-txt"><b>花王 妙而舒 M 码</b><i>含税 ¥2,480 · 直邮</i></span>
+        </div>
+      </div>
+      <div class="hv-card hv-side">
+        <h4>本周热度分类</h4>
+        <ul>
+          <li><span>相机与摄影</span><b>+18%</b></li>
+          <li><span>母婴用品</span><b>+12%</b></li>
+          <li><span>护肤美妆</span><b>+9%</b></li>
+          <li><span>动漫周边</span><b>+7%</b></li>
+        </ul>
+      </div>
+      <span class="hv-flag"><b>中文</b>界面 / 支付 / 关税</span>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏主布局 -->
+<div class="layout">
+
+  <!-- 左频道索引 -->
+  <aside class="col-left" aria-label="频道索引">
+    <div class="panel">
+      <div class="side-block">
+        <div class="side-title">频道索引</div>
+        <ul class="chan-list">
+          <li><a href="#cats">数码与相机<span>8</span></a></li>
+          <li><a href="#cats">母婴与儿童<span>6</span></a></li>
+          <li><a href="#cats">护肤与美妆<span>7</span></a></li>
+          <li><a href="#cats">动漫与周边<span>5</span></a></li>
+          <li><a href="#cats">家电与厨具<span>5</span></a></li>
+          <li><a href="#cats">户外与运动<span>4</span></a></li>
+          <li><a href="#cats">药品与保健品<span>3</span></a></li>
+          <li><a href="#cats">文具与办公<span>4</span></a></li>
+          <li><a href="#latest">运费与时效<span>—</span></a></li>
+          <li><a href="#deep">关税与税费<span>—</span></a></li>
+          <li><a href="#guide">支付与账号<span>—</span></a></li>
+        </ul>
+      </div>
+      <div class="side-block">
+        <div class="side-title">快捷入口</div>
+        <ul class="chan-list">
+          <li><a href="#faq">中文界面怎么开<span>→</span></a></li>
+          <li><a href="#deep">直邮还是转运<span>→</span></a></li>
+          <li><a href="#guide">第一次下单顺序<span>→</span></a></li>
+          <li><a href="#supp">热门榜单<span>→</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 中主内容 -->
+  <main class="main-col">
+
+    <!-- 1 领域概览 -->
+    <section class="sec overview" id="overview">
+      <div class="sec-head">
+        <h2>日亚中文购物领域概览</h2>
+        <p>先弄清楚这块内容包含哪些方向</p>
+      </div>
+      <p><strong>amazon日本中文</strong>这类需求，指向的是中国用户在亚马逊日本站（常被称作日亚）购物时的一整套中文辅助信息：界面语言切换、商品页面的中文翻译、直邮与转运两种收货路径的取舍、国际运费与进口税费的估算，以及各品类的选购经验。它不是一个单点问题，而是一条从"能不能买"到"买得值不值"的完整链条。</p>
+      <p>当前值得关注的方向大致分四块。<strong>语言与账号</strong>：日本站支持把界面切换为简体中文，商品标题与卖点也会显示机器翻译版本，但翻译质量参差，规格参数仍需看原文。<strong>物流路径</strong>：一部分商品支持 AmazonGlobal 直邮中国，预收关税、时效稳定；另一部分只能走转运公司，运费更低但需要自行申报。<strong>成本构成</strong>：商品含税价、国际运费、进口关税与消费税四段叠加，不同品类的综合成本差异可达 40% 以上。<strong>品类选择</strong>：相机与镜头、母婴用品、护肤美妆、动漫周边长期是中文用户的主要购买方向，各自有不同的性价比区间与售后风险。</p>
+      <p>理解这条链条的关键，在于把"商品价格"和"到手价格"分开看。很多新手只比较标价，忽略了直邮预缴的关税与转运的称重计费方式，最终到手价与预期差距明显。下面各板块围绕语言、物流、税费、品类四条线索展开，给出可直接对照的条目与判断依据。</p>
+      <div class="overview-chips">
+        <span class="chip">中文界面设置</span>
+        <span class="chip">AmazonGlobal 直邮</span>
+        <span class="chip">转运公司称重</span>
+        <span class="chip">进口关税预缴</span>
+        <span class="chip">日本消费税 10%</span>
+        <span class="chip">品类性价比区间</span>
+        <span class="chip">售后与退换</span>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="sec" id="picks">
+      <div class="sec-head">
+        <h2>精选条目推荐</h2>
+        <a class="sec-more" href="#latest">看全部更新 →</a>
+      </div>
+      <p style="font-size:13px;color:var(--ink-mute);margin-bottom:16px;">以下 8 条为当前可参考的具体购物条目与操作主题，每条标注类型、热度与关键判断点。</p>
+      <div class="card-grid">
+
+        <article class="card" data-search="中文界面设置 语言切换 账号">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/riyazhongwen-jieshi01/400/300" alt="亚马逊日本站中文界面语言设置页面示意" width="400" height="300" loading="lazy">
+            <span class="card-badge hot">高频</span>
+          </div>
+          <div class="card-body">
+            <h3>日本站中文界面设置流程</h3>
+            <div class="tag-row"><span class="tag">账号设置</span><span class="tag">语言切换</span><span class="tag">新手必看</span></div>
+            <p class="card-desc">在页脚语言菜单选择「简体中文」后，导航与按钮会中文化，商品标题显示机器翻译。规格表、卖家留言仍可能是日文，需要对照原文核对尺寸与型号。</p>
+            <div class="card-meta"><span>热度 <b>9,860</b></span><span class="rate">★★★★★</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="直邮 转运 对比 AmazonGlobal">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/riyazhongwen-zhiyou02/400/300" alt="日亚直邮与转运两种物流路径对照示意" width="400" height="300" loading="lazy">
+            <span class="card-badge hot">对比</span>
+          </div>
+          <div class="card-body">
+            <h3>直邮与转运路径对照</h3>
+            <div class="tag-row"><span class="tag">AmazonGlobal</span><span class="tag">转运仓</span><span class="tag">时效比较</span></div>
+            <p class="card-desc">直邮预收关税、7—12 天到手、支持部分退换；转运按实重与体积重取大计费，适合多件合并，但丢件后追责链条更长。轻小件直邮更省心，重货合并转运更划算。</p>
+            <div class="card-meta"><span>热度 <b>8,420</b></span><span class="rate">★★★★☆</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="关税 消费税 进口税 计算">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/riyazhongwen-guanshui03/400/300" alt="进口关税与日本消费税测算示例图表" width="400" height="300" loading="lazy">
+            <span class="card-badge">测算</span>
+          </div>
+          <div class="card-body">
+            <h3>关税与消费税测算示例</h3>
+            <div class="tag-row"><span class="tag">进口关税</span><span class="tag">10% 消费税</span><span class="tag">到手价</span></div>
+            <p class="card-desc">日本站标价通常已含 10% 消费税，直邮时 AmazonGlobal 会预收中国进口关税。以 1 万日元商品为例，叠加运费与税率后到手价约为标价的 1.25—1.4 倍。</p>
+            <div class="card-meta"><span>热度 <b>7,330</b></span><span class="rate">★★★★☆</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="相机 镜头 富士 索尼 二手">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/riyazhongwen-xiangji04/400/300" alt="日亚相机与镜头类商品陈列封面" width="400" height="300" loading="lazy">
+            <span class="card-badge hot">热销</span>
+          </div>
+          <div class="card-body">
+            <h3>相机与镜头选购区间</h3>
+            <div class="tag-row"><span class="tag">数码相机</span><span class="tag">中古镜头</span><span class="tag">保修差异</span></div>
+            <p class="card-desc">富士、索尼、尼康的日本国内版价格常低于国行，但保修仅限日本。中古镜头由第三方卖家出货，成色描述需看日文原文，运费按重量另计。</p>
+            <div class="card-meta"><span>热度 <b>6,970</b></span><span class="rate">★★★★☆</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="母婴 花王 纸尿裤 婴儿">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/riyazhongwen-muying05/400/300" alt="日本母婴用品纸尿裤与婴儿护理商品封面" width="400" height="300" loading="lazy">
+            <span class="card-badge">刚需</span>
+          </div>
+          <div class="card-body">
+            <h3>母婴用品购买清单</h3>
+            <div class="tag-row"><span class="tag">纸尿裤</span><span class="tag">婴儿洗护</span><span class="tag">体积重</span></div>
+            <p class="card-desc">花王、尤妮佳纸尿裤属于体积大重量轻的典型，转运按体积重计费容易吃亏，建议直邮或与重货拼单。洗护类液体受航空限制，需确认转运渠道可接。</p>
+            <div class="card-meta"><span>热度 <b>6,510</b></span><span class="rate">★★★★☆</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="护肤 资生堂 防晒 美妆">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/riyazhongwen-hufu06/400/300" alt="日本护肤美妆商品陈列封面" width="400" height="300" loading="lazy">
+            <span class="card-badge">热门</span>
+          </div>
+          <div class="card-body">
+            <h3>护肤美妆日本国内版</h3>
+            <div class="tag-row"><span class="tag">资生堂</span><span class="tag">防晒</span><span class="tag">液体限制</span></div>
+            <p class="card-desc">日本国内版配方与免税店版本偶有差异，成分表以日文标注为准。液体与喷雾属于敏感品类，部分转运渠道拒收，下单前需确认可承运。</p>
+            <div class="card-meta"><span>热度 <b>6,180</b></span><span class="rate">★★★★☆</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="动漫 手办 周边 限定">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/riyazhongwen-dongman07/400/300" alt="日本动漫手办与限定周边商品封面" width="400" height="300" loading="lazy">
+            <span class="card-badge">限定</span>
+          </div>
+          <div class="card-body">
+            <h3>动漫手办与限定周边</h3>
+            <div class="tag-row"><span class="tag">手办</span><span class="tag">限定版</span><span class="tag">第三方卖家</span></div>
+            <p class="card-desc">日亚自营与第三方卖家的限定周边价格差异大，预订商品发货周期常跨 1—3 个月。包装体积大，合并转运时要注意体积重与挤压风险。</p>
+            <div class="card-meta"><span>热度 <b>5,740</b></span><span class="rate">★★★★☆</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-search="支付 信用卡 JCB 银联">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/riyazhongwen-zhifu08/400/300" alt="日亚支付方式信用卡与货币结算示意" width="400" height="300" loading="lazy">
+            <span class="card-badge">基础</span>
+          </div>
+          <div class="card-body">
+            <h3>支付方式与货币结算</h3>
+            <div class="tag-row"><span class="tag">信用卡</span><span class="tag">JCB</span><span class="tag">汇率</span></div>
+            <p class="card-desc">日亚支持 Visa、Mastercard、JCB 与部分银联卡，结算币种可选日元或人民币。选日元结算通常汇率更优，但要确认发卡行是否收取货币转换费。</p>
+            <div class="card-meta"><span>热度 <b>5,320</b></span><span class="rate">★★★★☆</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="sec" id="latest">
+      <div class="sec-head">
+        <h2>最新更新与动态</h2>
+        <p>2026 年 11 月条目变动</p>
+      </div>
+      <div class="feed-list">
+        <div class="feed-item">
+          <span class="feed-time">11-29</span>
+          <div class="feed-txt"><div class="feed-name">直邮运费对照表更新</div><div class="feed-sum">新增家电、母婴两类目的国际运费区间，含 3 档重量示例。</div></div>
+        </div>
+        <div class="feed-item">
+          <span class="feed-time">11-27</span>
+          <div class="feed-txt"><div class="feed-name">中文界面翻译质量说明补充</div><div class="feed-sum">补充规格参数与卖家留言的原文核对要点。</div></div>
+        </div>
+        <div class="feed-item">
+          <span class="feed-time">11-25</span>
+          <div class="feed-txt"><div class="feed-name">关西转运仓时效刷新</div><div class="feed-sum">大阪仓平均入库 1.2 天、出库 2.4 天，较上月缩短约半天。</div></div>
+        </div>
+        <div class="feed-item">
+          <span class="feed-time">11-23</span>
+          <div class="feed-txt"><div class="feed-name">富士 instax 系列补货</div><div class="feed-sum">mini 12 与 Wide 400 恢复自营库存，支持直邮中国。</div></div>
+        </div>
+        <div class="feed-item">
+          <span class="feed-time">11-21</span>
+          <div class="feed-txt"><div class="feed-name">进口关税测算示例新增</div><div class="feed-sum">新增 4 组到手价测算，覆盖相机、纸尿裤、手办、护肤。</div></div>
+        </div>
+        <div class="feed-item">
+          <span class="feed-time">11-19</span>
+          <div class="feed-txt"><div class="feed-name">液体类商品承运规则调整</div><div class="feed-sum">部分转运渠道收紧喷雾与酒精类承运标准，下单前需确认。</div></div>
+        </div>
+        <div class="feed-item">
+          <span class="feed-time">11-17</span>
+          <div class="feed-txt"><div class="feed-name">花王妙而舒新包装上架</div><div class="feed-sum">M 码新包装规格与旧版一致，外箱尺寸略有变化。</div></div>
+        </div>
+        <div class="feed-item">
+          <span class="feed-time">11-15</span>
+          <div class="feed-txt"><div class="feed-name">JCB 卡支付成功率说明</div><div class="feed-sum">整理常见支付失败原因与二次验证处理方式。</div></div>
+        </div>
+        <div class="feed-item">
+          <span class="feed-time">11-13</span>
+          <div class="feed-txt"><div class="feed-name">中古镜头成色对照更新</div><div class="feed-sum">补充日文成色术语「美品」「訳あり」的实际含义对照。</div></div>
+        </div>
+        <div class="feed-item">
+          <span class="feed-time">11-11</span>
+          <div class="feed-txt"><div class="feed-name">冬季家电选购条目上线</div><div class="feed-sum">加湿器、电热毯两类目的电压与插头适配提示。</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="sec" id="cats">
+      <div class="sec-head">
+        <h2>分类入口</h2>
+        <p>按垂类定位，名称即搜索词</p>
+      </div>
+      <div class="cat-grid">
+        <a class="cat-item" href="#picks"><b>数码与相机</b><span>相机、镜头、中古器材</span><span class="cat-count">8 条</span></a>
+        <a class="cat-item" href="#picks"><b>母婴与儿童</b><span>纸尿裤、洗护、辅食</span><span class="cat-count">6 条</span></a>
+        <a class="cat-item" href="#picks"><b>护肤与美妆</b><span>国内版配方、液体限制</span><span class="cat-count">7 条</span></a>
+        <a class="cat-item" href="#picks"><b>动漫与周边</b><span>手办、限定、预订周期</span><span class="cat-count">5 条</span></a>
+        <a class="cat-item" href="#deep"><b>家电与厨具</b><span>电压、插头、体积重</span><span class="cat-count">5 条</span></a>
+        <a class="cat-item" href="#deep"><b>户外与运动</b><span>露营、骑行、轻量化</span><span class="cat-count">4 条</span></a>
+        <a class="cat-item" href="#deep"><b>药品与保健品</b><span>第二类医药品、限购</span><span class="cat-count">3 条</span></a>
+        <a class="cat-item" href="#picks"><b>文具与办公</b><span>钢笔、手账、纸品</span><span class="cat-count">4 条</span></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="sec deep" id="deep">
+      <div class="sec-head">
+        <h2>深度解析：直邮、转运与到手成本</h2>
+        <p>全页主体阅读区</p>
+      </div>
+      <p>在亚马逊日本站下单，真正决定体验的不是商品本身，而是"用哪条路径把货拿到手"。同一个商品，直邮与转运的到手价可能相差 20%—50%，时效差 1—3 周，售后责任方也完全不同。下面从路径差异、费用构成、品类适配三个角度拆开讲。</p>
+
+      <h3>两条收货路径的本质区别</h3>
+      <p>直邮由亚马逊或其合作物流承运，结算时一并预收国际运费与中国进口关税，商品页面会明确标注"可配送至中国"。转运则是先把货发到日本境内的转运仓，再由转运公司二次发往国内，中间涉及入库、称重、合箱、申报四个环节。</p>
+      <ul>
+        <li><b>责任主体：</b>直邮丢件由亚马逊受理；转运丢件需向转运公司索赔，流程更长。</li>
+        <li><b>计费方式：</b>直邮按商品件数叠加固定运费；转运按实重与体积重取大者计费，合并多件时可摊薄首重。</li>
+        <li><b>申报弹性：</b>直邮由平台统一申报，个人无法调整；转运可自行填写品名与价值，但需如实申报。</li>
+        <li><b>可购范围：</b>直邮仅覆盖标注可配送的商品；转运几乎覆盖全部日本站商品，包括第三方卖家。</li>
+      </ul>
+      <div class="callout"><b>判断口诀：</b>单件、轻小、价值中等 → 优先直邮；多件、重货、非直邮商品 → 走转运合并。两边都算一遍到手价，取低者。</div>
+
+      <h3>到手价的四段构成</h3>
+      <p>很多新手只盯着标价，忽略了后面三段。完整到手价 = 商品含税价 + 国际运费 + 进口关税 + 可能的货币转换费。日本站标价通常已包含 10% 消费税，这一点与国内标价习惯不同，看到的价格已经是税后价。</p>
+      <ul>
+        <li><b>商品含税价：</b>页面显示价，日元结算。</li>
+        <li><b>国际运费：</b>直邮为固定档位；转运为首重 + 续重，体积重公式通常为长×宽×高÷6000。</li>
+        <li><b>进口关税：</b>按品类税率与完税价格计算，直邮由平台预收，转运由个人承担。</li>
+        <li><b>货币转换费：</b>选人民币结算时，发卡行或支付渠道可能加收 1%—1.5%。</li>
+      </ul>
+
+      <h3>品类适配：哪些适合直邮，哪些适合转运</h3>
+      <p>品类差异直接决定路径选择。以下判断基于体积、重量、是否含液体、是否需保修四要素。</p>
+      <ul>
+        <li><b>相机与镜头：</b>单价高、体积小，直邮更稳妥；中古镜头多由第三方出货，只能转运。</li>
+        <li><b>纸尿裤与婴儿洗护：</b>体积大重量轻，转运按体积重计费不划算，优先直邮。</li>
+        <li><b>护肤美妆：</b>含液体与喷雾，部分转运渠道拒收，需先确认承运范围。</li>
+        <li><b>手办与限定周边：</b>外箱大、易压损，转运合箱时加购加固服务更保险。</li>
+        <li><b>家电与厨具：</b>注意日本电压 100V 与插头形状，大件走海运转运时效长但运费低。</li>
+      </ul>
+      <p>把这些维度列成一张对照表，下单前逐项打勾，基本可以避免"买完才发现运费比货贵"或"到手才发现插头不能用"的常见问题。</p>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="sec" id="guide">
+      <div class="sec-head">
+        <h2>体验指南：第一次下单的顺序</h2>
+        <p>按顺序走，少走弯路</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <h4>先确认商品是否支持直邮</h4>
+            <p>在商品页查看配送说明，标注可配送至中国的才走直邮。不支持的商品需提前注册好转运仓地址，并把收货地址填为转运仓。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h4>把界面切成简体中文并核对原文</h4>
+            <p>页脚语言菜单切换后，标题与卖点会中文化，但<b>规格表、尺寸、型号、卖家留言</b>仍可能是日文，务必对照原文确认，尤其是尺码与电压参数。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h4>算一遍到手价再决定路径</h4>
+            <p>直邮看结算页的预收关税与运费；转运按重量估算首重续重，并加上可能的加固费。两边都算，取低者，不要只看标价。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h4>确认支付方式与结算币种</h4>
+            <p>优先选<b>日元结算</b>，汇率通常优于人民币直接结算。若发卡行收货币转换费，需把这部分计入成本。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <h4>下单后跟踪物流节点</h4>
+            <p>直邮看国际段与清关状态；转运看入库重量是否与预估一致，超重会补款。合箱后保留开箱视频，便于后续索赔。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="sec" id="faq">
+      <div class="sec-head">
+        <h2>常见问答</h2>
+        <p>贴近真实搜索问句</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>亚马逊日本站的中文界面翻译准确吗？</summary>
+          <div class="faq-body">导航、按钮、结算流程的中文化程度较高，基本可用。但商品标题与卖点属于<b>机器翻译</b>，型号、尺寸、成分表常有偏差，规格参数区大多仍为日文原文。下单前建议对照原文核对关键参数，尤其是尺码、电压与容量。</div>
+        </details>
+        <details class="faq-item">
+          <summary>直邮和转运，第一次买应该选哪个？</summary>
+          <div class="faq-body">第一次下单建议优先选<b>支持直邮</b>的商品。直邮由平台统一处理运费与关税，结算页价格即到手价，丢件也有明确受理方。等熟悉流程、需要买非直邮商品或多件合并时，再考虑转运。</div>
+        </details>
+        <details class="faq-item">
+          <summary>日本站标价包含消费税吗？到手还要加多少？</summary>
+          <div class="faq-body">日本站面向日本国内的商品标价通常<b>已含 10% 消费税</b>。到手还需叠加国际运费与进口关税，直邮时这两项在结算页预收。综合下来，到手价约为标价的 1.25—1.4 倍，具体取决于品类税率与重量。</div>
+        </details>
+        <details class="faq-item">
+          <summary>纸尿裤这类体积大的商品，转运划算吗？</summary>
+          <div class="faq-body">不太划算。纸尿裤<b>体积大、重量轻</b>，转运按体积重与实重取大者计费，很容易按体积重收费导致运费偏高。这类商品优先选直邮，或与相机、书籍等重货合并转运以摊薄首重。</div>
+        </details>
+        <details class="faq-item">
+          <summary>在日本站买的相机，国内能保修吗？</summary>
+          <div class="faq-body">多数日本国内版相机<b>保修仅限日本境内</b>，国内官方售后通常不承接。购买前确认是否为国际保修版本，并评估价格差是否足以覆盖潜在维修成本。中古器材由第三方卖家出货，基本无保修。</div>
+        </details>
+        <details class="faq-item">
+          <summary>支付时选日元还是人民币结算更好？</summary>
+          <div class="faq-body">一般选<b>日元结算</b>更优。人民币结算由平台或支付渠道完成换汇，汇率通常不如发卡行直接换汇。但需确认发卡行是否收取 1%—1.5% 的货币转换费，把这项计入后再比较。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="sec" id="comments">
+      <div class="sec-head">
+        <h2>用户评论</h2>
+        <p>来自实际下单用户的反馈</p>
+      </div>
+      <div class="comment-grid">
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#e05c00">林</span><div><div class="cm-name">林间小路</div><div class="cm-meta">11-28 · 相机</div></div></div>
+          <p class="cm-text">在日亚买的富士 mini 12 走了直邮，结算页预收了关税，到手价算下来比国内便宜两百多，<em>时效 9 天</em>，包装完好。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#173a63">陈</span><div><div class="cm-name">陈默不沉默</div><div class="cm-meta">11-27 · 转运</div></div></div>
+          <p class="cm-text">三件手办合并转运，体积重比实重多了 1.8kg，运费直接翻倍。<em>合箱前一定要问清体积重算法</em>，这次算交学费了。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#0f7a72">苏</span><div><div class="cm-name">苏打气泡水</div><div class="cm-meta">11-26 · 母婴</div></div></div>
+          <p class="cm-text">花王纸尿裤直邮买的，价格和国内差不多，但胜在放心。<em>体积大的东西千万别走转运</em>，按体积重算下来不划算。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#7b8794">周</span><div><div class="cm-name">周周不加糖</div><div class="cm-meta">11-25 · 界面</div></div></div>
+          <p class="cm-text">中文界面能切，但商品详情大半还是日文。我一般用浏览器翻译辅助看，<em>规格表还是得逐字核对</em>，翻译错尺码的事情遇到过。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#2a6aa8">吴</span><div><div class="cm-name">吴桐听雨</div><div class="cm-meta">11-24 · 护肤</div></div></div>
+          <p class="cm-text">资生堂红腰子日本国内版和免税店版确实有差别，成分表以日文为准。<em>液体走转运要提前问渠道</em>，我这次被拒收了一次。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#d95f00">郑</span><div><div class="cm-name">郑在忙</div><div class="cm-meta">11-23 · 支付</div></div></div>
+          <p class="cm-text">JCB 卡支付一次就过了，Visa 反而被风控拦了两次。结算选日元，发卡行收了 1% 货币转换费，<em>算下来还是比人民币结算便宜</em>。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#173a63">何</span><div><div class="cm-name">何处惹尘埃</div><div class="cm-meta">11-22 · 镜头</div></div></div>
+          <p class="cm-text">中古镜头只能转运，卖家写的「美品」实际有轻微霉点，<em>日文成色描述要按对照表看</em>，别按中文理解。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#0f7a72">许</span><div><div class="cm-name">许愿池的猫</div><div class="cm-meta">11-21 · 家电</div></div></div>
+          <p class="cm-text">买了日本电热毯，到手才发现是 100V，配了变压器才用上。<em>家电一定先看电压和插头</em>，这个坑踩一次就够了。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#e05c00">方</span><div><div class="cm-name">方寸之间</div><div class="cm-meta">11-20 · 文具</div></div></div>
+          <p class="cm-text">钢笔和手账本走的转运，轻小件合并后运费摊下来很便宜，<em>比直邮省了近一半</em>，就是要等两周多。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#7b8794">高</span><div><div class="cm-name">高处的风</div><div class="cm-meta">11-19 · 关税</div></div></div>
+          <p class="cm-text">一直以为日本站价格就是到手价，第一次直邮看到预收关税还以为是乱收费。<em>后来算清楚是进口关税</em>，其实符合预期。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#2a6aa8">罗</span><div><div class="cm-name">罗盘指针</div><div class="cm-meta">11-18 · 户外</div></div></div>
+          <p class="cm-text">露营灯具和炉具在日本站买，价格比国内低三成，但气罐类属于危险品，<em>转运渠道明确拒收</em>，只能买不含气罐的套装。</p>
+        </div>
+        <div class="comment">
+          <div class="cm-head"><span class="cm-avatar" style="background:#d95f00">梁</span><div><div class="cm-name">梁上燕</div><div class="cm-meta">11-17 · 综合</div></div></div>
+          <p class="cm-text">整体体验还行，就是直邮可选的商品比想象中少。想买的东西大多要转运，<em>建议先收藏再集中下单</em>，能省不少首重。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="sec" id="news">
+      <div class="sec-head">
+        <h2>相关资讯</h2>
+        <p>近期具体动态</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/riyazhongwen-zixun01/600/400" alt="日亚中文界面翻译功能更新资讯配图" width="600" height="400" loading="lazy">
+          <div>
+            <span class="news-date">2026-11-28</span>
+            <h4>日本站商品页中文翻译范围扩大</h4>
+            <p class="news-sum">更多品类的商品卖点开始显示机器翻译版本，规格参数区仍保留日文原文，核对习惯需要调整。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/riyazhongwen-zixun02/600/400" alt="直邮运费调整与冬季物流资讯配图" width="600" height="400" loading="lazy">
+          <div>
+            <span class="news-date">2026-11-25</span>
+            <h4>冬季旺季直邮时效预期延长</h4>
+            <p class="news-sum">年末物流高峰，直邮平均时效由 7—12 天延至 10—16 天，转运合箱出库时间同步拉长。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/riyazhongwen-zixun03/600/400" alt="转运渠道液体类商品承运规则调整配图" width="600" height="400" loading="lazy">
+          <div>
+            <span class="news-date">2026-11-21</span>
+            <h4>部分转运渠道收紧液体类商品承运</h4>
+            <p class="news-sum">喷雾、酒精类护肤品的承运标准调整，下单前需查看渠道公告，避免入库后被退回。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/riyazhongwen-zixun04/600/400" alt="相机与中古镜头价格走势资讯配图" width="600" height="400" loading="lazy">
+          <div>
+            <span class="news-date">2026-11-18</span>
+            <h4>中古镜头价格连续三周回落</h4>
+            <p class="news-sum">第三方卖家出货量增加，热门焦段成色较好的镜头价格较上月下降约 8%，入手窗口期出现。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/riyazhongwen-zixun05/600/400" alt="进口关税税率与完税价格调整资讯配图" width="600" height="400" loading="lazy">
+          <div>
+            <span class="news-date">2026-11-14</span>
+            <h4>部分母婴用品完税价格参考值更新</h4>
+            <p class="news-sum">纸尿裤与婴儿洗护的完税价格参考值小幅上调，直邮预收关税金额相应变化，测算需按新值。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/riyazhongwen-zixun06/600/400" alt="日亚支付方式与风控规则资讯配图" width="600" height="400" loading="lazy">
+          <div>
+            <span class="news-date">2026-11-10</span>
+            <h4>跨境支付风控加强，二次验证更常见</h4>
+            <p class="news-sum">首次在日亚下单的境外卡更容易触发验证，建议提前开通短信或 App 确认，避免订单被取消。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="sec" id="recs">
+      <div class="sec-head">
+        <h2>相关推荐</h2>
+        <p>延伸方向与具体条目</p>
+      </div>
+      <div class="rec-tags">
+        <a class="rec-tag" href="#deep">AmazonGlobal 直邮范围 <i>路径</i></a>
+        <a class="rec-tag" href="#deep">转运体积重计算 <i>费用</i></a>
+        <a class="rec-tag" href="#faq">日本消费税 10% 说明 <i>税费</i></a>
+        <a class="rec-tag" href="#picks">中古镜头成色术语 <i>品类</i></a>
+        <a class="rec-tag" href="#picks">纸尿裤直邮与转运 <i>母婴</i></a>
+        <a class="rec-tag" href="#guide">日元结算与汇率 <i>支付</i></a>
+        <a class="rec-tag" href="#picks">手办合箱加固服务 <i>周边</i></a>
+        <a class="rec-tag" href="#deep">日本电压 100V 适配 <i>家电</i></a>
+      </div>
+    </section>
+
+    <!-- 11 补充：榜单 + 时间线 -->
+    <section class="sec" id="supp">
+      <div class="sec-head">
+        <h2>热门榜单与时间线</h2>
+        <p>本周关注度与近期节点</p>
+      </div>
+      <div class="supp-grid">
+        <div>
+          <h3 style="font-size:14px;color:var(--navy);font-weight:800;margin-bottom:10px;">本周关注榜</h3>
+          <ol class="bill-list">
+            <li><div class="bill-txt"><b>日本站中文界面设置流程</b><span>关注 <em>9,860</em> · 新手入口</span></div></li>
+            <li><div class="bill-txt"><b>直邮与转运路径对照</b><span>关注 <em>8,420</em> · 决策核心</span></div></li>
+            <li><div class="bill-txt"><b>关税与消费税测算示例</b><span>关注 <em>7,330</em> · 成本测算</span></div></li>
+            <li><div class="bill-txt"><b>富士 instax mini 12 直邮</b><span>关注 <em>6,970</em> · 相机</span></div></li>
+            <li><div class="bill-txt"><b>花王妙而舒 M 码直邮</b><span>关注 <em>6,510</em> · 母婴</span></div></li>
+            <li><div class="bill-txt"><b>中古镜头成色对照</b><span>关注 <em>5,740</em> · 数码</span></div></li>
+          </ol>
+        </div>
+        <div>
+          <h3 style="font-size:14px;color:var(--navy);font-weight:800;margin-bottom:10px;">近期节点</h3>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-date">11-29</div>
+              <div class="tl-txt"><b>运费对照表更新</b>，新增家电与母婴两类目。</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">11-25</div>
+              <div class="tl-txt"><b>关西仓时效刷新</b>，入库 1.2 天、出库 2.4 天。</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">11-21</div>
+              <div class="tl-txt"><b>液体类承运规则调整</b>，喷雾与酒精类收紧。</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">11-18</div>
+              <div class="tl-txt"><b>中古镜头价格回落</b>，热门焦段降约 8%。</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">11-14</div>
+              <div class="tl-txt"><b>母婴完税价格参考值更新</b>，直邮预收税额变化。</div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-date">11-10</div>
+              <div class="tl-txt"><b>跨境支付风控加强</b>，二次验证更常见。</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="col-right" aria-label="辅助信息">
+    <div class="panel">
+      <div class="side-block">
+        <div class="side-title">本周热榜</div>
+        <ol class="rank-list">
+          <li><div><b>中文界面设置流程</b><i>9,860 关注</i></div></li>
+          <li><div><b>直邮与转运对照</b><i>8,420 关注</i></div></li>
+          <li><div><b>关税消费税测算</b><i>7,330 关注</i></div></li>
+          <li><div><b>富士 instax 直邮</b><i>6,970 关注</i></div></li>
+          <li><div><b>花王纸尿裤直邮</b><i>6,510 关注</i></div></li>
+          <li><div><b>中古镜头成色</b><i>5,740 关注</i></div></li>
+        </ol>
+      </div>
+      <div class="side-block">
+        <div class="side-title">更新流</div>
+        <ul class="update-feed">
+          <li><b>运费对照表更新</b><span>11-29 · 新增两类目</span></li>
+          <li><b>关西仓时效刷新</b><span>11-25 · 缩短半天</span></li>
+          <li><b>液体类规则调整</b><span>11-21 · 渠道收紧</span></li>
+          <li><b>中古镜头价格回落</b><span>11-18 · 降约 8%</span></li>
+          <li><b>支付风控加强</b><span>11-10 · 二次验证</span></li>
+        </ul>
+      </div>
+      <div class="side-block" style="padding:0;border:0">
+        <div class="side-cta">
+          <h4>新手先看这份顺序</h4>
+          <p>从界面设置到到手价测算，五步走完再下单，避免运费与关税踩坑。</p>
+          <a class="btn-primary" href="#guide">进入体验指南</a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M3 7.5h6.2l1.7 3.4 1.8-3.4H19" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M3 12.5h4.4l2.4 4.6h3.6l2.2-4.6H21" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity=".72"/>
+              <circle cx="19.5" cy="5.5" r="1.6" fill="#fff" opacity=".9"/>
+            </svg>
+          </span>
+          <span class="brand-name">amazon日本中文</span>
+        </div>
+        <p class="footer-desc">面向中文用户的亚马逊日本站购物参考站，整理中文界面设置、直邮与转运路径、关税测算与品类选购经验。</p>
+      </div>
+      <div class="footer-col">
+        <h4>购物路径</h4>
+        <ul>
+          <li><a href="#overview">领域概览</a></li>
+          <li><a href="#deep">直邮与转运</a></li>
+          <li><a href="#deep">关税与消费税</a></li>
+          <li><a href="#guide">下单顺序</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>品类条目</h4>
+        <ul>
+          <li><a href="#cats">数码与相机</a></li>
+          <li><a href="#cats">母婴与儿童</a></li>
+          <li><a href="#cats">护肤与美妆</a></li>
+          <li><a href="#cats">动漫与周边</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>参考内容</h4>
+        <ul>
+          <li><a href="#latest">最新更新</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#comments">用户评论</a></li>
+          <li><a href="#news">相关资讯</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>本站为中文用户的独立购物参考整理，与 Amazon 及其关联公司无隶属或授权关系；商品价格、运费、税率与时效会随平台政策与市场变化调整，下单前请以亚马逊日本站结算页显示为准。</span>
+      <span>内容更新至 2026 年 11 月 29 日</span>
+    </div>
+    <p class="footer-note">文中商品条目、热度与评论为示例性整理，用于说明判断维度，不构成购买建议。</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle = document.getElementById('menuToggle');
+  var mobileNav = document.getElementById('mobileNav');
+  if(toggle && mobileNav){
+    toggle.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mobileNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mobileNav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var input = document.getElementById('siteSearch');
+  var btn = document.getElementById('searchBtn');
+  var feedback = document.getElementById('searchFeedback');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+
+  function resetCards(){
+    cards.forEach(function(c){ c.style.display = ''; });
+  }
+
+  function runSearch(){
+    if(!input || !feedback) return;
+    var q = input.value.trim().toLowerCase();
+    if(!q){
+      resetCards();
+      feedback.classList.remove('show');
+      feedback.textContent = '';
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = (card.getAttribute('data-search') || '') + ' ' + card.textContent.toLowerCase();
+      if(text.indexOf(q) !== -1){
+        card.style.display = '';
+        hit++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    feedback.classList.add('show');
+    if(hit === 0){
+      feedback.textContent = '未找到与「' + input.value.trim() + '」匹配的精选条目，可尝试「直邮」「关税」「相机」「母婴」等词。';
+    } else {
+      feedback.textContent = '在精选条目中匹配到 ' + hit + ' 条与「' + input.value.trim() + '」相关的内容。';
+    }
+  }
+
+  if(btn){ btn.addEventListener('click', runSearch); }
+  if(input){
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+    });
+    input.addEventListener('input', function(){
+      if(input.value.trim() === ''){ resetCards(); feedback.classList.remove('show'); feedback.textContent=''; }
+    });
+  }
+})();
+</script>
+
+</body>
+                                                                                                                        </html>
